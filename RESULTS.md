@@ -13,11 +13,10 @@ Range: 0.5 (random) → 1.0 (perfect)
 | Model | CV ROC-AUC | Notes |
 |---|---|---|
 | Baseline (DummyClassifier) | ~0.500 | Always predicts majority class |
-| Logistic Regression | ~0.985 | Strong linear baseline |
-| Random Forest | ~0.991 | Captures non-linearity |
-| Gradient Boosting | ~0.988 | Sequential error correction |
-| **Tuned [Winner] ✅** | **~0.996** | GridSearchCV optimised |
+| Logistic Regression | ~0.9959 | Strong linear baseline |
+| Random Forest | ~0.9896 | Captures non-linearity |
+| Gradient Boosting | ~0.9918 | Sequential error correction |
+| **Tuned [Winner] ✅** | **~0.9960** | GridSearchCV optimised |
 
-> Fill in your actual numbers after running the notebook.
 
 ## Best Hyperparameters (Tuned Model)
